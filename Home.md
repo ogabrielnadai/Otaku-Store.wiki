@@ -1,6 +1,6 @@
 Wiki da matéria Análise e Projeto de Sistemas da faculdade de Americana. Grupo Otaku Store - 2019/2
 
-Equipe:
+Equipe: 
 
 | Nome  | Matrícula | E-mail |
 | ------------- | ------------- |------------- |
