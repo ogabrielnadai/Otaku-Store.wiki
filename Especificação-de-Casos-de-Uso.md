@@ -6,7 +6,7 @@
 [[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_banca.png|alt=Banca]]
 
 ### Visitante
-[[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_Visitante.png|alt=Visitante]]
+[[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_visitante.png|alt=Visitante]]
 
 ### Usuário
 [[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_usuario.png|alt=Usuario]]
