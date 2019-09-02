@@ -96,4 +96,4 @@ Fonte
 http://www.dsc.ufcg.edu.br/~jacques/cursos/proj/gerenciadesenv/naofuncionais.htm
 Wilson de Pádua Paula Filho Engenharia de Software: Fundamentos, Métodos e Padrões. Rio de Janeiro: LTC,   2003. Segunda Edição
 
-< Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore >
+` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `

@@ -15,4 +15,4 @@ Dessa forma devem ser valorizados modelos simples, claros, com notações adequa
 ## Propostas de Modelagem
 * [Especificação de Casos de Uso](https://github.com/GabJango/Otaku-Store/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 
-< Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore >
+` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `
