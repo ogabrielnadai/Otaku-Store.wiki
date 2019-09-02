@@ -52,7 +52,7 @@ Conceito complementar a Abstração, é a elaboração em maior detalhes.
 Sistemas divididos em partes (componentes), permite um sistema complexo possa ser compreendido.
 
 ### Ocultação de informações
-cada modulo deve conter decisões de projetos e ocultadas dos outros módulos que farão uso. Os módulos comunicam entre si par obter as informações necessárias. 
+cada modulo deve conter decisões de projetos e ocultadas dos outros módulos que farão uso. Os módulos comunicam entre si par obter as informações necessárias.
 
 ## Metodologias de projeto
 Cada uma das metodologias adotam um conceito e cada uma possuem uma característica diferente para o projeto.
@@ -75,7 +75,7 @@ Viscosidade – Fazer coisas corretas é mais difícil do que coisas erradas
 Complexabilidade desnecessária – O sistema contém uma instrutora que não acrescenta valor
 Repetição desnecessário – O sistema possui repetições que não podem ser unificadas em uma única abstração
 Opacidade – A intenção do projeto é difícil de ler e intender
- 
+
 
 UML (Unified Modeling Language)
 Nas etapas de análise e projeto são produzidos comumente os seguintes diagramas:
@@ -90,8 +90,10 @@ Etapa de Projeto
 Diagrama de Sequência Detalhado (Projeto comportamental detalhado)
 Diagrama de Componentes (Projeto Arquitetural)
 Diagrama de Implantação (Projeto Arquitetural)
- 
+
 
 Fonte
 http://www.dsc.ufcg.edu.br/~jacques/cursos/proj/gerenciadesenv/naofuncionais.htm
 Wilson de Pádua Paula Filho Engenharia de Software: Fundamentos, Métodos e Padrões. Rio de Janeiro: LTC,   2003. Segunda Edição
+
+< Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore >

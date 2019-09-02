@@ -10,3 +10,5 @@
 
 ### Usuário
 [[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_usuario.png|alt=Usuario]]
+
+< Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore >

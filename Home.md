@@ -6,3 +6,5 @@ Equipe:
 | ------------- | ------------- |------------- |
 | Gabriel de Nadai  | 20171499 | nadai-ga@hotmail.com |
 | Kaique Cristian   | xxxxxxxx | xxxxxxxxxxxxxxxxxxx  |
+
+< Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore >
