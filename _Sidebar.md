@@ -1,6 +1,6 @@
 [[https://github.com/GabJango/Otaku-Store/blob/master/logo/otaku-store_logo.png|alt=Otaku Store]]
 
-###  [1 - Análise e Projeto de Sistemas - Visão geral](https://github.com/GabJango/PedRappi/wiki/Vis%C3%A3o-Geral)
+###  [1 - Análise e Projeto de Sistemas - Visão geral](https://github.com/GabJango/Otaku-Store/wiki/Vis%C3%A3o-Geral)
 
 ***
 
