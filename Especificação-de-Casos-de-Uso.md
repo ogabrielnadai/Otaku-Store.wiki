@@ -193,37 +193,4 @@
 1. O usuário e/ou visitante clica no ícone para voltar à página anterior.
 1. O usuário e/ou visitante retorna a página com a lista de bancas.
 
-## 7 UC07 - Sugerir restaurante (via configurações do perfil)
-[Voltar ao Índice](#indice)
-
-### 7.1 Descrição
-* Permite que o usuário possa sugerir novas  bancas pré-selecionados pelo aplicativo por meio de votação ou sugerindo uma nova banca não citada pelo aplicativo
-
-### 7.2 Ator Principal
-* Usuários
-
-### 7.3 Pré-condições
-* Usuário estar logado no sistema.
-* O Usuário deve entrar na aba do perfil.
-* O Usuário deve entrar nas de configurações.
-
-### 7.4 Pós-condições
-* O aplicativo retorna uma mensagem de confirmação da sugestão
-
-### 7.5 Fluxo de Eventos
-#### 7.5.1 Fluxo principal
-1. O usuário acessa a página de perfil.
-1. O usuário acessa as configurações.
-1. O usuário clica em sugerir bancas.
-1. O usuário vota em uma banca sugerida pelo aplicativo.
-1. O usuário sugere uma nova banca informando email, nome do estabelecimento e contato
-
-#### 7.5.2 Fluxo Alternativo FA01: Busca restaurante
-1. O usuário busca uma banca para votar.
-1. O usuário vota na banca buscada.
-
-#### 7.5.3 Fluxo Alternativo FA02: Voltar para a página anterior
-1. O usuário clica no ícone para voltar à página anterior.
-1. O usuário retorna a página de configurações..
-
 ` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `
