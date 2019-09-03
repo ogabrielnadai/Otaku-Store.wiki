@@ -20,8 +20,8 @@ Este caso de uso refere-se à criação uma conta pessoal por cada visitante.
 Visitante
 
 ## 1.3 Pré-condições
-Possuir o link da aplicação Otaku Store instalada
-Conexão estável com a internet
+1. Possuir o link da aplicação Otaku Store instalada
+1. Conexão estável com a internet
 ## 1.4 Pós-condições
 Criação de conta pessoal por conta do visitante no Otaku Store
 ## 1.5 Fluxo de Eventos
