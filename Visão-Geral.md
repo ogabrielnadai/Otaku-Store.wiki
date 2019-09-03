@@ -13,7 +13,7 @@
 * [Projeto de Software](#projeto-de-software)
 * [Objetivos do projeto](#objetivos-do-projeto)
 * [Princípios de Projeto](#princ%C3%ADpios-de-projeto)
-* [Princípios de Projeto](#conceitos-de-projeto)
+* [Conceitos de projeto](#conceitos-de-projeto)
 * [Metodologias de projeto](#metodologias-de-projeto)
 * [Princípios de projetos](#princ%C3%ADpios-de-projetos)
 
