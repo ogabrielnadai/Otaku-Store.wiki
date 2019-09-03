@@ -8,10 +8,12 @@
 ***
 
 ## Indice
-* [UC01 - Cadastrar-se na Otaku Store](#10-uc01---cadastrar-se-na-otaku-store)
-* [UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
+* [UC01 - Cadastrar-se na Otaku Store](#1-uc01-cadastrar-se-na-otaku-store)
+* [UC02 - Visualizar o descobrir](#2-uc02-visualizar-o-descobrir)
+* [UC03 - Visualizar o menu de configurações](#3-uc03-visualizar-o-menu-de-configurações)
 
-## 1.0 UC01 - Cadastrar-se na Otaku Store
+
+## 1. UC01 - Cadastrar-se na Otaku Store
 [Voltar ao Índice](#indice)
 
 ### 1.1 Descrição
@@ -47,7 +49,7 @@
 1. O campo é limpo
 1. Volta para os passos 1 do [FA01] ou 2 do [FA02].
 
-## 2 UC02 - Visualizar o descobrir
+## 2. UC02 - Visualizar o descobrir
 [Voltar ao Índice](#indice)
 
 ### 2.1 Descrição
@@ -68,6 +70,34 @@
 1. Visitante é redirecionado para lista sugerida pelo Otaku Store com o filtro descobrir[FE01]
 
 ### 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo Otaku Store não é mostrada corretamente
+1. Visitante recarrega a página.
+1. Volta para o passo 2 do fluxo principal
+
+## 3. UC03 - Visualizar o menu de configurações
+[Voltar ao Índice](#indice)
+
+### 3.1 Descrição
+* Este caso de uso refere-se ao acesso do menu de configurações pelo visitante ou usuário.
+
+### 3.2 Ator Principal
+* Visitante/usuário
+
+### 3.3 Pré-condições
+* Possuir o link da aplicação Otaku Store instalada
+* Conexão estável com a internet
+
+### 3.4 Pós-condições
+* Visualização do menu de configurações pessoais
+
+### 3.5 Fluxo de Eventos
+### 3.5.1 Fluxo principal
+1. Visitante ou usuário acessa o aplicativo do Otaku Store
+1. Visitante ou usuário clica no ícone "Eu"
+1. Visitante ou usuário [FE01]
+1. Usuário clica no botão "configurações", que possui a forma de uma engrenagem.
+1. Menu de configurações é acessado com sucesso
+
+### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
 1. Visitante recarrega a página.
 1. Volta para o passo 2 do fluxo principal
 

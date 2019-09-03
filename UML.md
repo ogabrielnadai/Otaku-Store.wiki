@@ -13,9 +13,9 @@
 
 ### Índice
 
-* [Diagrama sugerir Banca de Mangá](#Banca)
-* [Diagrama da Banca de Visitante - Fluxo Básico](#Visitante)
-* [Diagrama da Banca de Usuário - Fluxo Básico](#Usuário)
+* [Diagrama sugerir Banca de Mangá](#banca)
+* [Diagrama da Banca de Visitante - Fluxo Básico](#visitante)
+* [Diagrama da Banca de Usuário - Fluxo Básico](#usuário)
 
 ### Banca
 [[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_banca.png|alt=Banca]]
