@@ -11,7 +11,7 @@
 ### Usuário
 [[https://github.com/GabJango/Otaku-Store/blob/master/casos_de_uso/Caso_de_uso_usuario.png|alt=Usuario]]
 
-# 1.0 UC01 - Cadastrar-se na Otaku Store
+## 1.0 UC01 - Cadastrar-se na Otaku Store
 
 ## 1.1 Descrição
 Este caso de uso refere-se à criação uma conta pessoal por cada visitante.
@@ -19,13 +19,13 @@ Este caso de uso refere-se à criação uma conta pessoal por cada visitante.
 ## 1.2 Ator Principal
 Visitante
 
-## 1.3 Pré-condições
+### 1.3 Pré-condições
 * Possuir o link da aplicação Otaku Store instalada
 * Conexão estável com a internet
-## 1.4 Pós-condições
+### 1.4 Pós-condições
 * Criação de conta pessoal por conta do visitante no Otaku Store
-## 1.5 Fluxo de Eventos
-## 1.5.1 Fluxo principal
+### 1.5 Fluxo de Eventos
+### 1.5.1 Fluxo principal
 1. Visitante acessa o aplicativo do Otaku Store
 1. Visitante clica no menu ícone "Eu"
 1. Visitante clica em "Entrar ou cadastrar"
@@ -35,13 +35,13 @@ Visitante
 1. Visitante realiza login no Facebook
 1. Visitante permite o Otaku Store utilizar suas informações do Facebook
 1. Visitante é redirecionado para seu perfil
-## 1.5.3 Fluxo Alternativo FA02: Entrar com email
+### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 1. Visitante preenche os campos: nome, telefone, email e senha. [FE01]
 1. Visitante clica em "Criar conta".
 1. Visitante recebe mensagem de criação de conta no Otaku Store em seu email.
 1. Visitante é redirecionado para o seu perfil.
 
-## 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
+### 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
 1. Visitante preenche os campos de forma incorreta
 1. O campo é limpo
 1. Volta para os passos 1 do [FA01] ou 2 do [FA02].
