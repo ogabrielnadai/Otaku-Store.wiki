@@ -1,3 +1,9 @@
+| Data | Descrição | Nome |
+| ------------- | ------------- |------------- |
+| 02/09/2019  | Criação do Documento  | Gabriel de Nadai |
+
+***
+
 ## 1.0 UC01 - Cadastrar-se na Otaku Store
 
 ### 1.1 Descrição
