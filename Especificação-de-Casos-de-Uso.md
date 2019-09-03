@@ -3,6 +3,7 @@
 | Data | Descrição | Nome |
 | ------------- | ------------- |------------- |
 | 03/09/2019  | Criação do Documento  | Gabriel de Nadai |
+| 03/09/2019  | Atualização e adição de dos casos de uso Visitante/restaurante/usuário  | Gabriel de Nadai |
 
 ***
 
