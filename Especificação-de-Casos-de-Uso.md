@@ -8,7 +8,7 @@
 ***
 
 ## Indice
-* [UC01 - Cadastrar-se na Otaku Store](#2-uc01---cadastrar-se-na-otaku-store)
+* [UC01 - Cadastrar-se na Otaku Store](#1-uc01---cadastrar-se-na-otaku-store)
 * [UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
 * [UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)
 
