@@ -13,7 +13,7 @@
 - [2 UC02 - Buscar Banca ou Mangá](#2-uc02---buscar-banca-ou-mang%C3%A1)
 - [3 UC03 - Visualizar avaliações de bancas](#3-uc03---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
 - [4 UC04 - Adicionar um mangá ao carrinho](#4-uc04---adicionar-um-mang%C3%A1-ao-carrinho)
-- [5 UC05 - Realizar Pedido](#5-uc05---realizar-pedido)
+- [5 UC05 - Realizar Pedido](#5-uc05----realizar-pedido)
 - [6 UC06 - Visualizar Perfil de banca](#6-uc06---visualizar-perfil-de-banca)
 - [7 UC07 - Acessar Informações de contato do Otaku Store](#7-u07---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
 - [8 UC08 - Visualizar lista de bancas](#8-uc08---visualizar-lista-de-bancas)
