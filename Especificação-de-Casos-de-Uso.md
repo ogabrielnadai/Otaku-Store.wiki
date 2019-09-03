@@ -13,10 +13,10 @@
 
 ## 1.0 UC01 - Cadastrar-se na Otaku Store
 
-## 1.1 Descrição
+### 1.1 Descrição
 Este caso de uso refere-se à criação uma conta pessoal por cada visitante.
 
-## 1.2 Ator Principal
+### 1.2 Ator Principal
 Visitante
 
 ### 1.3 Pré-condições
