@@ -1,6 +1,6 @@
 | Data | Descrição | Nome |
 | ------------- | ------------- |------------- |
-| 02/09/2019  | Criação do Documento  | Gabriel de Nadai |
+| 03/09/2019  | Criação do Documento  | Gabriel de Nadai |
 
 ***
 
