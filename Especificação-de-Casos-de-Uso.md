@@ -12,7 +12,7 @@
 * [UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
 
 ## 1.0 UC01 - Cadastrar-se na Otaku Store
-[Voltar ao Índice](#índice)
+[Voltar ao Índice](#Índice)
 
 ### 1.1 Descrição
 * Este caso de uso refere-se à criação uma conta pessoal por cada visitante.
@@ -48,7 +48,7 @@
 1. Volta para os passos 1 do [FA01] ou 2 do [FA02].
 
 ## 2 UC02 - Visualizar o descobrir
-[Voltar ao Índice](#índice)
+[Voltar ao Índice](#Índice)
 
 ### 2.1 Descrição
 * Este caso de uso refere-se ao acesso do filtro descobrir pelo visitante ou usuário.
