@@ -12,13 +12,13 @@
 - [1 UC01 - Visualizar o descobrir](#1-uc01---visualizar-o-descobrir)
 - [2 UC02 - Buscar Banca ou Mangá](#2-uc02---buscar-banca-ou-mang%C3%A1)
 - [3 UC03 - Visualizar avaliações de bancas](#3-uc03---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
-- [4 UC04 - Adicionar um mangá ao carrinho](#5-uc05---adicionar-um-mang%C3%A1-ao-carrinho)
-- [5 UC05 - Realizar Pedido](#6-uc06---realizar-pedido)
-- [6 UC06 - Visualizar Perfil de banca](#8-uc08---visualizar-perfil-de-banca)
-- [7 UC07 - Acessar Informações de contato do Otaku Store](#9-u09---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
-- [8 UC08 - Visualizar lista de bancas](#10-uc10---visualizar-lista-de-bancas)
-- [9 UC09 - Visualizar Resumo do pedido](#11-uc11---visualizar-resumo-do-pedido)
-- [10 UC10 - Visualizar lista de mangás](#12-uc12---visualizar-lista-de-mang%C3%A1s)
+- [4 UC04 - Adicionar um mangá ao carrinho](#4-uc04---adicionar-um-mang%C3%A1-ao-carrinho)
+- [5 UC05 - Realizar Pedido](#5-uc05---realizar-pedido)
+- [6 UC06 - Visualizar Perfil de banca](#6-uc06---visualizar-perfil-de-banca)
+- [7 UC07 - Acessar Informações de contato do Otaku Store](#7-u07---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
+- [8 UC08 - Visualizar lista de bancas](#8-uc08---visualizar-lista-de-bancas)
+- [9 UC09 - Visualizar Resumo do pedido](#9-uc09---visualizar-resumo-do-pedido)
+- [10 UC10 - Visualizar lista de mangás](#10-uc10---visualizar-lista-de-mang%C3%A1s)
 
 
 ## 1 UC01 - Visualizar o descobrir
