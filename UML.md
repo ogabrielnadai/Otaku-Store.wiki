@@ -13,7 +13,7 @@
 
 ### Índice
 
-* Diagrama sugerir Banca de Mangás
+* [Diagrama sugerir Banca de Mangá](https://github.com/GabJango/Otaku-Store/wiki/UML#Banca)
 * Diagrama da Banca de Visitante - Fluxo Básico
 * Diagrama da Banca de Usuário - Fluxo Básico
 
