@@ -9,31 +9,31 @@
 
 ## Indice
 
-- [1 UC01 - Cadastrar-se na Otaku Store](#1-uc01---cadastrar-se-na-otaku-store)
-- [2 UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
-- [3 UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)
-- [4 UC04 - Buscar Banca ou Mangá](#4-uc04---buscar-banca-ou-mang%C3%A1)
-- [5 UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)
-- [6 UC06 - Visualizar avaliações de bancas](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
-- [7 UC07 - Adicionar um banca aos favoritos](#7-uc07---adicionar-um-banca-aos-favoritos)
-- [8 UC08 - Trocar endereço](#8-uc08---trocar-endere%C3%A7o)
-- [9 UC09 - Adicionar um mangá ao carrinho](#9-uc09---adicionar-um-mang%C3%A1-ao-carrinho)
-- [10 UC10 - Realizar Pedido](#10-uc10---realizar-pedido)
-- [11 UC11 - Realizar Pagamento](#11-uc11---realizar-pagamento)
-- [12 UC12 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplica%C3%A7%C3%A3o-otaku-store)
-- [13 UC13 - Visualizar histórico de pedidos](#13-uc13---visualizar-hist%C3%B3rico-de-pedidos)
-- [14 UC14 - Efetuar login no Otaku Store](#14-uc14---efetuar-login-no-otaku-store)
-- [15 UC15 - Acessar Perfil de Usuário](#15-uc15---acessar-perfil-de-usu%C3%A1rio)
-- [16 UC16 - Visualizar Perfil de banca](#16-uc16---visualizar-perfil-de-banca)
-- [17 UC17 - Acessar Termos de Uso da Otaku Store](#17-uc17---acessar-termos-de-uso-da-otaku-store)
-- [18 UC18 - Acessar Informações de contato do Otaku Store](#18-uc18---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
-- [19 UC19 - Visualizar lista de bancas](#19-uc19---visualizar-lista-de-bancas)
-- [20 UC20 - Alterar Dados pessoais](#20-uc20---alterar-dados-pessoais)
-- [21 UC21 - Inserir CPF/CNPJ](#21-uc21---inserir-cpfcnpj)
-- [22 UC22 - Visualizar Resumo do pedido](#22-uc22---visualizar-resumo-do-pedido)
-- [23 UC23 - Visualizar lista de mangás](#23-uc23---visualizar-lista-de-mang%C3%A1s)
+<!-- - [1 UC01 - Cadastrar-se na Otaku Store](#1-uc01---cadastrar-se-na-otaku-store) -->
+- [1 UC01 - Visualizar o descobrir](#1-uc01---visualizar-o-descobrir)
+<!-- - [3 UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es) -->
+- [2 UC02 - Buscar Banca ou Mangá](#2-uc02---buscar-banca-ou-mang%C3%A1)
+<!-- - [5 UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es) -->
+- [3 UC03 - Visualizar avaliações de bancas](#3-uc03---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
+<!-- - [7 UC07 - Adicionar um banca aos favoritos](#7-uc07---adicionar-um-banca-aos-favoritos) -->
+- [4 UC04 - Trocar endereço](#4-uc04---trocar-endere%C3%A7o)
+- [5 UC05 - Adicionar um mangá ao carrinho](#5-uc05---adicionar-um-mang%C3%A1-ao-carrinho)
+- [6 UC06 - Realizar Pedido](#6-uc16---realizar-pedido)
+<!-- - [11 UC11 - Realizar Pagamento](#11-uc11---realizar-pagamento) -->
+<!-- - [12 UC12 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplica%C3%A7%C3%A3o-otaku-store) -->
+- [7 UC07 - Visualizar histórico de pedidos](#7-uc07---visualizar-hist%C3%B3rico-de-pedidos)
+<!-- - [14 UC14 - Efetuar login no Otaku Store](#14-uc14---efetuar-login-no-otaku-store) -->
+<!-- - [15 UC15 - Acessar Perfil de Usuário](#15-uc15---acessar-perfil-de-usu%C3%A1rio) -->
+- [8 UC08- Visualizar Perfil de banca](#8-uc08---visualizar-perfil-de-banca)
+<!-- - [17 UC17 - Acessar Termos de Uso da Otaku Store](#17-uc17---acessar-termos-de-uso-da-otaku-store) -->
+- [9 UC09 - Acessar Informações de contato do Otaku Store](#9-u09---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
+- [10 UC10 - Visualizar lista de bancas](#10-uc10---visualizar-lista-de-bancas)
+<!-- - [20 UC20 - Alterar Dados pessoais](#20-uc20---alterar-dados-pessoais) -->
+<!-- - [21 UC21 - Inserir CPF/CNPJ](#21-uc21---inserir-cpfcnpj) -->
+- [11 UC11 - Visualizar Resumo do pedido](#11-uc11---visualizar-resumo-do-pedido)
+- [12 UC12 - Visualizar lista de mangás](#12-uc12---visualizar-lista-de-mang%C3%A1s)
 
-## 1 UC01 - Cadastrar-se na Otaku Store
+<!-- ## 1 UC01 - Cadastrar-se na Otaku Store
 [Voltar ao Índice](#indice)
 
 ### 1.1 Descrição
@@ -70,9 +70,9 @@
 #### 1.5.4 Fluxo de Exceção FE01: Campos preenchidos incorretamente
 1. Visitante preenche os campos de forma incorreta
 1. O campo é limpo
-1. Volta para os passos 1 do [FA01] ou 2 do [FA02].
+1. Volta para os passos 1 do [FA01] ou 2 do [FA02]. -->
 
-## 2 UC02 - Visualizar o descobrir
+## 1 UC01 - Visualizar o descobrir
 [Voltar ao Índice](#indice)
 
 ### 2.1 Descrição
@@ -98,7 +98,7 @@
 1. Visitante recarrega a aplicação.
 1. Volta para o passo 2 do fluxo principal
 
-## 3 UC03 - Visualizar o menu de configurações
+<!-- ## 3 UC03 - Visualizar o menu de configurações
 [Voltar ao Índice](#indice)
 
 ### 3.1 Descrição
@@ -124,9 +124,9 @@
 
 #### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
 1. Visitante recarrega a aplicação
-1. Volta para o passo 2 do fluxo principal
+1. Volta para o passo 2 do fluxo principal -->
 
-## 4 UC04 - Buscar Banca ou Mangá
+## 2 UC02 - Buscar Banca ou Mangá
 [Voltar ao Índice](#indice)
 
 ### 4.1 Descrição
@@ -157,7 +157,7 @@
 1. Visitante ou usuário não confirma a pesquisa de banca ou mangá.
 1. A banca ou mangá não é pesquisado
 
-## 5 UC05 - Configurar outras notificações
+<!-- ## 5 UC05 - Configurar outras notificações
 [Voltar ao Índice](#indice)
 
 ### 5.1 Descrição
@@ -181,9 +181,9 @@
 1. Visitante ou usuário [FE01]
 1. Usuário clica no botão "configurações", que possui a forma de uma engrenagem.
 1. Usuário clica em "notificações"
-1. Usuário ativa ou desativa as "notificações"
+1. Usuário ativa ou desativa as "notificações" -->
 
-## 6 UC06 - Visualizar avaliações de bancas
+## 3 UC03 - Visualizar avaliações de bancas
 [Voltar ao Índice](#indice)
 
 ### 6.1 Descrição
@@ -217,7 +217,7 @@
 1. O usuário e/ou visitante retorna a página com a lista de bancas.
 
 
-## 7 UC07 - Adicionar um banca aos favoritos
+<!-- ## 7 UC07 - Adicionar um banca aos favoritos
 [Voltar ao Índice](#indice)
 
 ### 7.1 Descrição
@@ -247,9 +247,9 @@
 1. O usuário visualiza a lista de bancas próximas.
 1. O usuário acessa a página da banca que deseja favoritar.
 1. O usuário clica no botão "Favoritar banca", que possui a forma de um coração.
-1. A banca é adicionada à lista de favoritos do usuário.
+1. A banca é adicionada à lista de favoritos do usuário. -->
 
-## 8 UC08 - Trocar endereço
+## 4 UC04 - Trocar endereço
 [Voltar ao Índice](#indice)
 
 ### 8.1 Descrição
@@ -283,7 +283,7 @@
 1. Localização é trocada.
 
 
-## 9 UC09 - Adicionar um mangá ao carrinho
+## 5 UC05 - Adicionar um mangá ao carrinho
 [Voltar ao Índice](#indice)
 
 ### 9.1 Descrição
@@ -325,7 +325,7 @@
 1. Visitante/usuário seleciona o botão de “+”, para adicionar mais um mangá do mesmo, ou clica no botão de “-”, para retirar o mangá.
 1. O valor total dos mangás é alterado automaticamente.
 
-## 10 UC10 - Realizar Pedido
+## 6 UC06 - Realizar Pedido
 [Voltar ao Índice](#indice)
 
 ### 10.1 Descrição
@@ -357,7 +357,7 @@
 1. O usuário escolhe o banca fora do horário de funcionamento.
 1. A aplicação avisa ao usuário que a banca está fora do horário de funcionamento.
 
-## 11 UC11 - Realizar Pagamento
+<!-- ## 11 UC11 - Realizar Pagamento
 [Voltar ao Índice](#indice)
 
 ### 11.1 Descrição
@@ -417,9 +417,9 @@
 
 #### 12.5.2 Fluxo de Exceção [FE01] - Falta de conexão com internet
 1. A aplicação retorna uma mensagem de erro.
-1. Usuário tem sua sessão encerrada pela aplicação.
+1. Usuário tem sua sessão encerrada pela aplicação. -->
 
-## 13 UC13 - Visualizar histórico de pedidos
+## 7 UC07 - Visualizar histórico de pedidos
 [Voltar ao Índice](#indice)
 
 ### 13.1 Descrição
@@ -447,7 +447,7 @@
 1. A aplicação envia mensagem informando que o usuário não possui pedidos.
 
 
-## 14 UC14 - Efetuar login no Otaku Store
+<!-- ## 14 UC14 - Efetuar login no Otaku Store
 [Voltar ao Índice](#indice)
 
 ### 14.1 Descrição
@@ -529,9 +529,9 @@ Os campos são limpos.
 #### 15.5.4 Fluxo de Exceção [FE01] - Dados inseridos de forma incorreta
 1. O sistema mostra mensagem de dados incorretos.
 1. Os campos são limpos.
-1. Volta para o passo 1 do fluxo principal.
+1. Volta para o passo 1 do fluxo principal. -->
 
-## 16 UC16 - Visualizar Perfil de banca
+## 8 UC08- Visualizar Perfil de banca
 [Voltar ao Índice](#indice)
 
 ### 16.1 Descrição
@@ -566,7 +566,7 @@ Os campos são limpos.
 1. Usuário/visitante retorna para a lista de bancas.
 1. Voltar para passo [FP03].
 
-## 17 UC17 - Acessar Termos de Uso da Otaku Store
+<!-- ## 17 UC17 - Acessar Termos de Uso da Otaku Store
 [Voltar ao Índice](#indice)
 
 ### 17.1 Descrição
@@ -594,9 +594,9 @@ Os campos são limpos.
 
 #### 17.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
 1. A aplicação retorna uma mensagem de erro.
-1. Usuário/visitante retorna para as configurações.
+1. Usuário/visitante retorna para as configurações -->
 
-## 18 UC18 - Acessar Informações de contato do Otaku Store
+## 9 UC09 - Acessar Informações de contato do Otaku Store
 [Voltar ao Índice](#indice)
 
 ### 18.1 Descrição
@@ -633,7 +633,7 @@ Os campos são limpos.
 1. A aplicação retorna uma mensagem de erro.
 1. Usuário/visitante retorna para as configurações.
 
-## 19 UC19 - Visualizar lista de bancas
+## 10 UC10 - Visualizar lista de bancas
 [Voltar ao Índice](#indice)
 
 ### 19.1 Descrição
@@ -658,7 +658,7 @@ Os campos são limpos.
 1. A aplicação retorna uma mensagem de erro.
 1. Usuário/visitante se mantém no menu inicial da aplicação.
 
-## 20 UC20 - Alterar Dados pessoais
+<!-- ## 20 UC20 - Alterar Dados pessoais
 [Voltar ao Índice](#indice)
 
 ### 20.1 Descrição
@@ -718,9 +718,9 @@ Os campos são limpos.
 
 #### 21.5.3 Fluxo de Exceção FE01: CPF/CNPJ inválidos.
 1. A aplicação retorna uma mensagem informando CPF/CNPJ inaválido.
-1. Usuário retorna a página de pagamento.
+1. Usuário retorna a página de pagamento. -->
 
-## 22 UC22 - Visualizar Resumo do pedido
+## 11 UC11 - Visualizar Resumo do pedido
 [Voltar ao Índice](#indice)
 
 ### 22.1 Descrição
@@ -754,7 +754,7 @@ Os campos são limpos.
 1. O quantidade do pedido é alterado.
 1. O preço do pedido é alterado.
 
-## 23 UC23 - Visualizar lista de mangás
+## 12 UC12 - Visualizar lista de mangás
 [Voltar ao Índice](#indice)
 
 ### 23.1 Descrição
