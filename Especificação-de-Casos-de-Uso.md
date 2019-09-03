@@ -6,9 +6,10 @@
 | 03/09/2019  | Criação do Documento  | Gabriel de Nadai |
 
 ***
+
 ## Índice
 * [UC01 - Cadastrar-se na Otaku Store](#10-uc01---cadastrar-se-na-otaku-store)
-* [UC02 - Visualizar o descobrir](#20-uc02---visualizar-o-descobrir)
+* [UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
 
 ## 1.0 UC01 - Cadastrar-se na Otaku Store
 
@@ -45,26 +46,28 @@ Visitante
 1. O campo é limpo
 1. Volta para os passos 1 do [FA01] ou 2 do [FA02].
 
-# 2 UC02 - Visualizar o descobrir
+## 2 UC02 - Visualizar o descobrir
 Voltar ao Índice
 
-## 2.1 Descrição
+### 2.1 Descrição
 Este caso de uso refere-se ao acesso do filtro descobrir pelo visitante ou usuário.
 
-## 2.2 Ator Principal
+### 2.2 Ator Principal
  Visitante/usuário
 
-## 2.3 Pré-condições
+### 2.3 Pré-condições
 Possuir o link da aplicação Otaku Store instalada
 Conexão estável com a internet
-## 2.4 Pós-condições
+### 2.4 Pós-condições
 Visualização da lista sugerida pelo Otaku Store com o filtro descobrir
-## 2.5 Fluxo de Eventos
-## 2.5.1 Fluxo principal
+### 2.5 Fluxo de Eventos
+### 2.5.1 Fluxo principal
 Visitante acessa o link da Otaku Store
 Visitante clica no menu ícone "Descobrir"
 Visitante é redirecionado para lista sugerida pelo Otaku Store com o filtro descobrir[FE01]
 
-## 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo Otaku Store não é mostrada corretamente
+### 2.5.2 Fluxo de Exceção FE01: Lista sugerida pelo Otaku Store não é mostrada corretamente
 Visitante recarrega a página.
 Volta para o passo 2 do fluxo principal
+
+` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `
