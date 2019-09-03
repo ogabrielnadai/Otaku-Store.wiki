@@ -13,7 +13,7 @@
 
 ### Índice
 
-* [Diagrama sugerir Banca de Mangá](UML#Banca)
+* [Diagrama sugerir Banca de Mangá](#Banca)
 * Diagrama da Banca de Visitante - Fluxo Básico
 * Diagrama da Banca de Usuário - Fluxo Básico
 
