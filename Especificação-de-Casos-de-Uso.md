@@ -24,8 +24,10 @@
 ### 1.3 Pré-condições
 * Possuir o link da aplicação Otaku Store instalada
 * Conexão estável com a internet
+
 ### 1.4 Pós-condições
 * Criação de conta pessoal por conta do visitante no Otaku Store
+
 ### 1.5 Fluxo de Eventos
 ### 1.5.1 Fluxo principal
 1. Visitante acessa o aplicativo do Otaku Store
@@ -37,6 +39,7 @@
 1. Visitante realiza login no Facebook
 1. Visitante permite o Otaku Store utilizar suas informações do Facebook
 1. Visitante é redirecionado para seu perfil
+
 ### 1.5.3 Fluxo Alternativo FA02: Entrar com email
 1. Visitante preenche os campos: nome, telefone, email e senha. [FE01]
 1. Visitante clica em "Criar conta".
@@ -60,8 +63,10 @@
 ### 2.3 Pré-condições
 * Possuir o link da aplicação Otaku Store instalada
 * Conexão estável com a internet
+
 ### 2.4 Pós-condições
 * Visualização da lista sugerida pelo Otaku Store com o filtro descobrir
+
 ### 2.5 Fluxo de Eventos
 ### 2.5.1 Fluxo principal
 1. Visitante acessa o link da Otaku Store
