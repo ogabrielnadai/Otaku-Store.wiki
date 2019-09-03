@@ -10,27 +10,27 @@
 
 - [1 UC01 - Cadastrar-se na Otaku Store](#1-uc01---cadastrar-se-na-otaku-store)
 - [2 UC02 - Visualizar o descobrir](#2-uc02---visualizar-o-descobrir)
-- [3 UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configuracoes)
-- [4 UC04 - Buscar Banca ou Mangá](#4-uc04---buscar-banca-ou-manga)
-- [5 UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notificacoes)
-- [6 UC06 - Visualizar avaliações de bancas](#6-uc06---visualizar-avaliacoes-de-bancas)
+- [3 UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es)
+- [4 UC04 - Buscar Banca ou Mangá](#4-uc04---buscar-banca-ou-mang%C3%A1)
+- [5 UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es)
+- [6 UC06 - Visualizar avaliações de bancas](#6-uc06---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
 - [7 UC07 - Adicionar um banca aos favoritos](#7-uc07---adicionar-um-banca-aos-favoritos)
-- [8 UC08 - Trocar endereço](#8-uc08---trocar-endereco)
-- [9 UC09 - Adicionar um mangá ao carrinho](#9-uc09---adicionar-um-manga-ao-carrinho)
+- [8 UC08 - Trocar endereço](#8-uc08---trocar-endere%C3%A7o)
+- [9 UC09 - Adicionar um mangá ao carrinho](#9-uc09---adicionar-um-mang%C3%A1-ao-carrinho)
 - [10 UC10 - Realizar Pedido](#10-uc10---realizar-pedido)
 - [11 UC11 - Realizar Pagamento](#11-uc11---realizar-pagamento)
-- [12 UC12 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplicacao-otaku-store)
-- [13 UC13 - Visualizar histórico de pedidos](#13-uc13---visualizar-historico-de-pedidos)
+- [12 UC12 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplica%C3%A7%C3%A3o-otaku-store)
+- [13 UC13 - Visualizar histórico de pedidos](#13-uc13---visualizar-hist%C3%B3rico-de-pedidos)
 - [14 UC14 - Efetuar login no Otaku Store](#14-uc14---efetuar-login-no-otaku-store)
-- [15 UC15 - Acessar Perfil de Usuário](#15-uc15---acessar-perfil-de-usuario)
+- [15 UC15 - Acessar Perfil de Usuário](#15-uc15---acessar-perfil-de-usu%C3%A1rio)
 - [16 UC16 - Visualizar Perfil de banca](#16-uc16---visualizar-perfil-de-banca)
 - [17 UC17 - Acessar Termos de Uso da Otaku Store](#17-uc17---acessar-termos-de-uso-da-otaku-store)
-- [18 UC18 - Acessar Informações de contato do Otaku Store](#18-uc18---acessar-informacoes-de-contato-do-otaku-store)
+- [18 UC18 - Acessar Informações de contato do Otaku Store](#18-uc18---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
 - [19 UC19 - Visualizar lista de bancas](#19-uc19---visualizar-lista-de-bancas)
 - [20 UC20 - Alterar Dados pessoais](#20-uc20---alterar-dados-pessoais)
 - [21 UC21 - Inserir CPF/CNPJ](#21-uc21---inserir-cpfcnpj)
 - [22 UC22 - Visualizar Resumo do pedido](#22-uc22---visualizar-resumo-do-pedido)
-- [23 UC23 - Visualizar lista de mangás](#23-uc23---visualizar-lista-de-mangas)
+- [23 UC23 - Visualizar lista de mangás](#23-uc23---visualizar-lista-de-mang%C3%A1s)
 
 ## 1 UC01 - Cadastrar-se na Otaku Store
 [Voltar ao Índice](#indice)
@@ -419,7 +419,7 @@
 1. Usuário tem sua sessão encerrada pela aplicação.
 
 ## 13 UC13 - Visualizar histórico de pedidos
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 13.1 Descrição
 * Esse caso de uso se refere ao encerramento da sessão do usuário na aplicação do Otaku Store.
@@ -447,7 +447,7 @@
 
 
 ## 14 UC14 - Efetuar login no Otaku Store
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 14.1 Descrição
 * Este caso de uso trata do acesso do usuário à sua conta pessoal, criada por ele por meio do cadastro.
@@ -496,7 +496,7 @@ Os campos são limpos.
 1. Volta para o passo 1 do FA02.
 
 ## 15 UC15 - Acessar Perfil de Usuário
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 15.1 Descrição
 * Este caso de uso destina-se à visualização e edição de dados pessoais pelo usuário.
@@ -531,7 +531,7 @@ Os campos são limpos.
 1. Volta para o passo 1 do fluxo principal.
 
 ## 16 UC16 - Visualizar Perfil de banca
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 16.1 Descrição
 * Visualização da lista de mangás da banca escolhida.
@@ -566,7 +566,7 @@ Os campos são limpos.
 1. Voltar para passo [FP03].
 
 ## 17 UC17 - Acessar Termos de Uso da Otaku Store
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 17.1 Descrição
 * A aplicação deve disponibilizar as informações de termos e condições da aplicação.
@@ -596,7 +596,7 @@ Os campos são limpos.
 1. Usuário/visitante retorna para as configurações.
 
 ## 18 UC18 - Acessar Informações de contato do Otaku Store
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 18.1 Descrição
 * A aplicação deve disponibilizar acesso para contato com o Otaku Store.
@@ -633,7 +633,7 @@ Os campos são limpos.
 1. Usuário/visitante retorna para as configurações.
 
 ## 19 UC19 - Visualizar lista de bancas
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 19.1 Descrição
 * A aplicação deve disponibilizar uma lista de Bancas disponíveis, informando se esse está aberto.
@@ -658,7 +658,7 @@ Os campos são limpos.
 1. Usuário/visitante se mantém no menu inicial da aplicação.
 
 ## 20 UC20 - Alterar Dados pessoais
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 20.1 Descrição
 * A aplicação oferece a possibilidade de o usuário poder alterar seus dados cadastrais.
@@ -686,7 +686,7 @@ Os campos são limpos.
 1. A aplicação retorna a página anterior.
 
 ## 21 UC21 - Inserir CPF/CNPJ
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 21.1 Descrição
 * a aplicação deve disponibilizar a opção de inserir o CPF/CNPJ do usuário.
@@ -720,7 +720,7 @@ Os campos são limpos.
 1. Usuário retorna a página de pagamento.
 
 ## 22 UC22 - Visualizar Resumo do pedido
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 22.1 Descrição
 * a aplicação informa no carrinho o resumo do pedido que o usuário está fazendo.
@@ -754,7 +754,7 @@ Os campos são limpos.
 1. O preço do pedido é alterado.
 
 ## 23 UC23 - Visualizar lista de mangás
-[Voltar ao índice](#Índice)
+[Voltar ao Índice](#indice)
 
 ### 23.1 Descrição
 * A aplicação deve exibir a lista de todos os mangás das bancas cadastradas.
