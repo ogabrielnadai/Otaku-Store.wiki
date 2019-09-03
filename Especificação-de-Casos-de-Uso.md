@@ -7,8 +7,8 @@
 
 ***
 ## Índice
-* [UC01 - Cadastrar-se na Otaku Store](#1.0 UC01 - Cadastrar-se na Otaku Store)
-* [UC02 - Visualizar o descobrir](#2.0 UC02 - Visualizar o descobrir)
+* [UC01 - Cadastrar-se na Otaku Store](#10 UC01 - Cadastrar-se na Otaku Store)
+* [UC02 - Visualizar o descobrir](#20 UC02 - Visualizar o descobrir)
 
 
 ## 1.0 UC01 - Cadastrar-se na Otaku Store
