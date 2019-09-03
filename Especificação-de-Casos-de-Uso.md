@@ -12,15 +12,13 @@
 - [1 UC01 - Visualizar o descobrir](#1-uc01---visualizar-o-descobrir)
 - [2 UC02 - Buscar Banca ou Mangá](#2-uc02---buscar-banca-ou-mang%C3%A1)
 - [3 UC03 - Visualizar avaliações de bancas](#3-uc03---visualizar-avalia%C3%A7%C3%B5es-de-bancas)
-- [4 UC04 - Trocar endereço](#4-uc04---trocar-endere%C3%A7o)
-- [5 UC05 - Adicionar um mangá ao carrinho](#5-uc05---adicionar-um-mang%C3%A1-ao-carrinho)
-- [6 UC06 - Realizar Pedido](#6-uc16---realizar-pedido)
-- [7 UC07 - Visualizar histórico de pedidos](#7-uc07---visualizar-hist%C3%B3rico-de-pedidos)
-- [8 UC08- Visualizar Perfil de banca](#8-uc08---visualizar-perfil-de-banca)
-- [9 UC09 - Acessar Informações de contato do Otaku Store](#9-u09---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
-- [10 UC10 - Visualizar lista de bancas](#10-uc10---visualizar-lista-de-bancas)
-- [11 UC11 - Visualizar Resumo do pedido](#11-uc11---visualizar-resumo-do-pedido)
-- [12 UC12 - Visualizar lista de mangás](#12-uc12---visualizar-lista-de-mang%C3%A1s)
+- [4 UC04 - Adicionar um mangá ao carrinho](#5-uc05---adicionar-um-mang%C3%A1-ao-carrinho)
+- [5 UC05 - Realizar Pedido](#6-uc06---realizar-pedido)
+- [6 UC06 - Visualizar Perfil de banca](#8-uc08---visualizar-perfil-de-banca)
+- [7 UC07 - Acessar Informações de contato do Otaku Store](#9-u09---acessar-informa%C3%A7%C3%B5es-de-contato-do-otaku-store)
+- [8 UC08 - Visualizar lista de bancas](#10-uc10---visualizar-lista-de-bancas)
+- [9 UC09 - Visualizar Resumo do pedido](#11-uc11---visualizar-resumo-do-pedido)
+- [10 UC10 - Visualizar lista de mangás](#12-uc12---visualizar-lista-de-mang%C3%A1s)
 
 
 ## 1 UC01 - Visualizar o descobrir
@@ -115,60 +113,24 @@
 1. O usuário e/ou visitante clica no ícone para voltar à página anterior.
 1. O usuário e/ou visitante retorna a página com a lista de bancas.
 
-
-
-## 4 UC04 - Trocar endereço
+## 4 UC04 - Adicionar um mangá ao carrinho
 [Voltar ao Índice](#indice)
 
 ### 4.1 Descrição
-* Este caso de uso refere-se à trocar a localização atual do visitante ou usuário.
+* Após a escolha do mangá desejado o usuário/visitante envia-o para o carrinho.
 
 ### 4.2 Ator Principal
-* Visitante ou Usuário.
+* Usuário/visitante
 
 ### 4.3 Pré-condições
 * Acessar a aplicação Otaku Store.
 * Conexão estável com a internet.
 
 ### 4.4 Pós-condições
-* Sistema respondendo coerentemente com a localização inserida.
+* Adição dos mangás no carrinho.
 
 ### 4.5 Fluxo de Eventos
 #### 4.5.1 Fluxo principal
-1. Visitante ou usuário acessa a aplicação Otaku Store
-1. Visitante ou usuário clica no ícone "TROCAR"
-1. Visitante ou usuário seleciona a opção “Usar minha localização”
-1. Localização é trocada usando GPS do aparelho
-
-#### 4.5.2 Fluxo Alternativo FA01: Inserir endereço manualmente
-1. Visitante ou usuário seleciona a opção "Inserir endereço".
-1. Visitante ou usuário coloca seu CEP para ajudar, ou vai diretamente preencher os campos: estado, cidade, endereço, número.
-1. Visitante ou usuário seleciona o endereço sugerido pela aplicação.
-1. Localização é trocada.
-
-#### 4.5.3 Fluxo Alternativo FA02: Utilizar últimos endereços utilizados
-1. Visitante ou usuário seleciona dentre os endereços listados na tabela “Últimos endereços usados”
-1. Localização é trocada.
-
-
-## 5 UC05 - Adicionar um mangá ao carrinho
-[Voltar ao Índice](#indice)
-
-### 5.1 Descrição
-* Após a escolha do mangá desejado o usuário/visitante envia-o para o carrinho.
-
-### 5.2 Ator Principal
-* Usuário/visitante
-
-### 5.3 Pré-condições
-* Acessar a aplicação Otaku Store.
-* Conexão estável com a internet.
-
-### 5.4 Pós-condições
-* Adição dos mangás no carrinho.
-
-### 5.5 Fluxo de Eventos
-#### 5.5.1 Fluxo principal
 1. Visitante/usuário acessa a aplicação da Otaku Store.
 1. Visitante/usuário visualiza a lista de bancas.
 1. Visitante/usuário seleciona um banca desejada.
@@ -180,7 +142,7 @@
 1. Visitante/usuário visualiza todos os mangás escolhidos.
 1. Visitante/usuário visualiza o valor total com a taxa de entrega.
 
-#### 5.5.2 Fluxo Alternativo FA01: Adicionar mais itens ao carrinho
+#### 4.5.2 Fluxo Alternativo FA01: Adicionar mais itens ao carrinho
 1. Visitante/usuário após já terem escolhido o primeiro mangá, clica no botão “Adicionar mais itens”.
 1. Visitante/usuário seleciona outra banca ou mangá.
 1. Visitante/usuário visualiza o mangá e o valor total.
@@ -188,128 +150,98 @@
 1. Visitante/usuário visualiza todos os mangás escolhidos.
 1. Visitante/usuário visualiza o valor total com a taxa de entrega.
 
-#### 5.5.3 Fluxo Alternativo FA02: Altera quantidade dos mangás
+#### 4.5.3 Fluxo Alternativo FA02: Altera quantidade dos mangás
 1. Visitante/usuário enviar o mangá desejado ao carrinho.
 1. Visitante/usuário seleciona o botão de “+”, para adicionar mais um mangá do mesmo, ou clica no botão de “-”, para retirar o mangá.
 1. O valor total dos mangás é alterado automaticamente.
 
-## 6 UC06 - Realizar Pedido
+## 5 UC05  - Realizar Pedido
 [Voltar ao Índice](#indice)
 
-### 6.1 Descrição
+### 5.1 Descrição
 * Concluir as etapas de escolha de banca e de mangá, assim como o realizar pagamento.
 
-### 6.2 Ator Principal
+### 5.2 Ator Principal
 * Usuários
 
-### 6.3 Pré-condições
+### 5.3 Pré-condições
 * Usuário estar logado no sistema.
 * Adicionar mangá ao carrinho
 
-### 6.4 Pós-condições
+### 5.4 Pós-condições
 * Entrega do mangá pedido realizado pelo entregador.
 
-### 6.5 Fluxo de Eventos
-#### 6.5.1 Fluxo principal
+### 5.5 Fluxo de Eventos
+#### 5.5.1 Fluxo principal
 1. O usuário seleciona o mangá.
 1. O usuário adiciona o mangá ao carrinho.
 1. O usuário escolhe a forma de pagamento.
 1. O usuário finaliza o pagamento.
 1. A aplicação apresenta status do pedido.
 
-#### 6.5.2 Fluxo Alternativo FA01: Adicionar comentário ao pedido
+#### 5.5.2 Fluxo Alternativo FA01: Adicionar comentário ao pedido
 1. O usuário adiciona comentário ao pedido.
 1. Voltar para o passo [FP04].
 
-#### 6.5.3 Fluxo de Exceção FE01: banca fechado
+#### 5.5.3 Fluxo de Exceção FE01: banca fechado
 1. O usuário escolhe o banca fora do horário de funcionamento.
 1. A aplicação avisa ao usuário que a banca está fora do horário de funcionamento.
 
-
-## 7 UC07 - Visualizar histórico de pedidos
+## 6 UC06- Visualizar Perfil de banca
 [Voltar ao Índice](#indice)
 
-### 7.1 Descrição
-* Esse caso de uso se refere ao encerramento da sessão do usuário na aplicação do Otaku Store.
-
-### 7.2 Ator Principal
-* Usuário.
-
-### 7.3 Pré-condições
-* Acessar a aplicação Otaku Store.
-* Conexão estável com a internet.
-* Usuário estar logado no sistema.
-
-### 7.4 Pós-condições
-* Usuário possui sua sessão encerrada na aplicação.
-
-### 7.5 Fluxo de Eventos
-#### 7.5.1 Fluxo Principal
-1. Usuário acessa o menu de configurações, clicando em sua foto ou avatar.
-1. Usuário seleciona a aba "pedidos".
-1. A aplicação redireciona o usuário para uma página com todos os seus pedidos.
-
-#### 7.5.2 Fluxo Alternativo [FA01] - Usuário não possui nenhum pedido realizado
-1. Usuário acessa o histórico de pedidos.
-1. A aplicação envia mensagem informando que o usuário não possui pedidos.
-
-
-
-## 8 UC08- Visualizar Perfil de banca
-[Voltar ao Índice](#indice)
-
-### 8.1 Descrição
+### 6.1 Descrição
 * Visualização da lista de mangás da banca escolhida.
 
-### 8.2 Ator Principal
+### 6.2 Ator Principal
 * Usuários/Visitantes
 
-### 8.3 Pré-condições
+### 6.3 Pré-condições
 * bancas nas proximidades terem sido listadas
 
-### 8.4 Pós-condições
+### 6.4 Pós-condições
 * Perfil de banca ser acessado.
 * lista de mangás ser apresentado na tela.
 
-### 8.5 Fluxo de Eventos
-#### 8.5.1 Fluxo principal
+### 6.5 Fluxo de Eventos
+#### 6.5.1 Fluxo principal
 1. O usuário/visitante abre a aplicação.
 1. O Usuário/visitante visualiza lista de bancas.
 1. O Usuário/visitante seleciona um banca.
 1. Perfil de banca é acessado.
 1. Lista dos mangás é mostrada na tela.
 
-#### 8.5.2 Fluxo Alternativo FA01: Visualizar avaliações
+#### 6.5.2 Fluxo Alternativo FA01: Visualizar avaliações
 1. Usuário/visitante seleciona aba de avaliações da banca.
 
-#### 8.5.3 Fluxo Alternativo FA02: Visualizar Informações
+#### 6.5.3 Fluxo Alternativo FA02: Visualizar Informações
 1. Usuário/visitante seleciona aba de informações da banca.
 
-#### 8.5.4 Fluxo de Exceção FE01: Erro na apresentação do Perfil das bancas
+#### 6.5.4 Fluxo de Exceção FE01: Erro na apresentação do Perfil das bancas
 1. A aplicação retorna uma mensagem de erro.
 1. Usuário/visitante retorna para a lista de bancas.
 1. Voltar para passo [FP03].
 
 
-## 9 UC09 - Acessar Informações de contato do Otaku Store
+## 7 UC07 - Acessar Informações de contato do Otaku Store
 [Voltar ao Índice](#indice)
 
-### 9.1 Descrição
+### 7.1 Descrição
 * A aplicação deve disponibilizar acesso para contato com o Otaku Store.
 
-### 9.2 Ator Principal
+### 7.2 Ator Principal
 * Usuários/Visitantes
 
-### 9.3 Pré-condições
+### 7.3 Pré-condições
 * Acesso à internet
 * e-mail válido
 * Número de telefone
 
-### 9.4 Pós-condições
+### 7.4 Pós-condições
 * Solicitação enviada com sucesso
 
-### 9.5 Fluxo de Eventos
-#### 9.5.1 Fluxo principal
+### 7.5 Fluxo de Eventos
+#### 7.5.1 Fluxo principal
 1. O usuário/visitante abre a aplicação.
 1. O Usuário/visitante acessa as configurações.
 1. O Usuário/visitante seleciona a opção "Fale conosco"[FA01].
@@ -317,61 +249,61 @@
 1. O Usuário/visitante seleciona para enviar uma nova solicitação[FA02].
 1. O Usuário/visitante insere seus dados junto com sua solicitação para o Otaku Store.
 
-#### 9.5.2 Fluxo Alternativo FA01: Acessar outras opções.
+#### 7.5.2 Fluxo Alternativo FA01: Acessar outras opções.
 1. Usuário/visitante seleciona seleciona outra opção nas
  configurações.
 
-#### 9.5.3 Fluxo Alternativo FA02: Acessar dúvidas com respostas pré definidas.
+#### 7.5.3 Fluxo Alternativo FA02: Acessar dúvidas com respostas pré definidas.
 1. Usuário/visitante seleciona seleciona dúvidas mais comuns com respostas já definidas.
 
-#### 9.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
+#### 7.5.3 Fluxo de Exceção FE01: Acesso aos termos de uso sem internet.
 1. A aplicação retorna uma mensagem de erro.
 1. Usuário/visitante retorna para as configurações.
 
-## 10 UC10 - Visualizar lista de bancas
+## 8 UC08 - Visualizar lista de bancas
 [Voltar ao Índice](#indice)
 
-### 10.1 Descrição
+### 8.1 Descrição
 * A aplicação deve disponibilizar uma lista de Bancas disponíveis, informando se esse está aberto.
 
-### 10.2 Ator Principal
+### 8.2 Ator Principal
 * Usuários/Visitantes.
 
-### 10.3 Pré-condições
+### 8.3 Pré-condições
 * Acesso à internet.
 
-### 10.4 Pós-condições
+### 8.4 Pós-condições
 * Lista de bancas é visualizada com sucesso.
 
-### 10.5 Fluxo de Eventos
-#### 10.5.1 Fluxo principal
+### 8.5 Fluxo de Eventos
+#### 8.5.1 Fluxo principal
 1. O usuário/visitante abre a aplicação.
 1. O usuário/visitante abre a lista de bancas.
 1. Lista de bancas é visualizada, com diferenciação de bancas abertas e fechadas.
 
-#### 10.5.3 Fluxo de Exceção FE01: Acesso a lista sem internet
+#### 8.5.3 Fluxo de Exceção FE01: Acesso a lista sem internet
 1. A aplicação retorna uma mensagem de erro.
 1. Usuário/visitante se mantém no menu inicial da aplicação.
 
 
-## 11 UC11 - Visualizar Resumo do pedido
+## 9 UC09 - Visualizar Resumo do pedido
 [Voltar ao Índice](#indice)
 
-### 11.1 Descrição
+### 9.1 Descrição
 * a aplicação informa no carrinho o resumo do pedido que o usuário está fazendo.
 
-### 11.2 Ator Principal
+### 9.2 Ator Principal
 * Usuário/visitante
 
-### 11.3 Pré-condições
+### 9.3 Pré-condições
 * Acesso à internet
 * Ter escolhido os mangás
 
-### 11.4 Pós-condições
+### 9.4 Pós-condições
 * Resumo do pedido mostrado na tela
 
-### 11.5 Fluxo de Eventos
-#### 11.5.1 Fluxo principal
+### 9.5 Fluxo de Eventos
+#### 9.5.1 Fluxo principal
 1. O usuário/visitante abre a aplicação.
 1. O usuário/visitante seleciona o banca.
 1. O usuário/visitante seleciona os mangás da banca.
@@ -379,56 +311,60 @@
 1. O usuário/visitante seleciona o carrinho.
 1. A aplicação exibe o resumo do pedido.[FA01][FA02]
 
-#### 11.5.2 Fluxo Alternativo FA01: Adicionar mais itens.
+#### 9.5.2 Fluxo Alternativo FA01: Adicionar mais itens.
 1. O usuário/visitante seleciona a opção de adicionar mais itens ao carrinho.
 1. a aplicação retorna a página de mangás da banca escolhida.
 
-#### 11.5.3 Fluxo Alternativo FA02: Aumentar/diminui a quantidade do pedido.
+#### 9.5.3 Fluxo Alternativo FA02: Aumentar/diminui a quantidade do pedido.
 1. Usuário/visitante seleciona o ícone para aumentar ou diminuir a quantidade do pedido.
 1. O quantidade do pedido é alterado.
 1. O preço do pedido é alterado.
 
-## 12 UC12 - Visualizar lista de mangás
+## 10 UC10 - Visualizar lista de mangás
 [Voltar ao Índice](#indice)
 
-### 12.1 Descrição
+### 10.1 Descrição
 * A aplicação deve exibir a lista de todos os mangás das bancas cadastradas.
 
-### 12.2 Ator Principal
+### 10.2 Ator Principal
 * Usuários/visitante
 
-### 12.3 Pré-condições
+### 10.3 Pré-condições
 * Acesso à internet
 
-### 12.4 Pós-condições
+### 10.4 Pós-condições
 * Lista com todos os mangás da banca selecionado.
 
-### 12.5 Fluxo de Eventos
-#### 12.5.1 Fluxo principal
+### 10.5 Fluxo de Eventos
+#### 10.5.1 Fluxo principal
 1. O usuário/visitante abre a aplicação.
 1. O usuário/visitante seleciona o banca.
 1. A aplicação exibe a lista dos mangás da banca.[FA01][FA02]
 
-#### 12.5.2 Fluxo Alternativo FA01: Aba avaliações.
+#### 10.5.2 Fluxo Alternativo FA01: Aba avaliações.
 1. Usuário/visitante seleciona a aba de Avaliações da banca.
 1. A aplicação exibe uma lista com as avaliações feitas pelos os usuários da banca
 
-#### 12.5.3 Fluxo Alternativo FA02: Aba informações.
+#### 10.5.3 Fluxo Alternativo FA02: Aba informações.
 1. O usuário seleciona a aba informações.
 1. A aplicação exibe informações das bancas inseridas pela própria banca.
 
 ` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `
 <!-- - [1 UC01 - Cadastrar-se na Otaku Store](#1-uc01---cadastrar-se-na-otaku-store) -->
-<!-- - [5 UC05 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es) -->
+<!-- - [4 UC04 - Configurar outras notificações](#5-uc05---configurar-outras-notifica%C3%A7%C3%B5es) -->
 <!-- - [7 UC07 - Adicionar um banca aos favoritos](#7-uc07---adicionar-um-banca-aos-favoritos) -->
-<!-- - [11 UC11 - Realizar Pagamento](#11-uc11---realizar-pagamento) -->
-<!-- - [12 UC12 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplica%C3%A7%C3%A3o-otaku-store) -->
+<!-- - [9 UC09 - Realizar Pagamento](#11-uc11---realizar-pagamento) -->
+<!-- - [10 UC10 - Deslogar da aplicação Otaku Store](#12-uc12---deslogar-da-aplica%C3%A7%C3%A3o-otaku-store) -->
 <!-- - [14 UC14 - Efetuar login no Otaku Store](#14-uc14---efetuar-login-no-otaku-store) -->
 <!-- - [15 UC15 - Acessar Perfil de Usuário](#15-uc15---acessar-perfil-de-usu%C3%A1rio) -->
 <!-- - [17 UC17 - Acessar Termos de Uso da Otaku Store](#17-uc17---acessar-termos-de-uso-da-otaku-store) -->
 <!-- - [20 UC20 - Alterar Dados pessoais](#20-uc20---alterar-dados-pessoais) -->
 <!-- - [21 UC21 - Inserir CPF/CNPJ](#21-uc21---inserir-cpfcnpj) -->
 <!-- - [3 UC03 - Visualizar o menu de configurações](#3-uc03---visualizar-o-menu-de-configura%C3%A7%C3%B5es) -->
+<!-- - [4 UC04 - Trocar endereço](#4-uc04---trocar-endere%C3%A7o) -->
+<!-- - [7 UC07 - Visualizar histórico de pedidos](#7-uc07---visualizar-hist%C3%B3rico-de-pedidos) -->
+
+
 <!-- ## 1 UC01 - Cadastrar-se na Otaku Store
 
 [Voltar ao Índice](#indice)
@@ -495,7 +431,7 @@
 #### 3.5.2 Fluxo de Exceção FE01: Menu de configurações não é carregado
 1. Visitante recarrega a aplicação
 1. Volta para o passo 2 do fluxo principal -->
-<!-- ## 5 UC05 - Configurar outras notificações
+<!-- ## 4 UC04 - Configurar outras notificações
 [Voltar ao Índice](#indice)
 
 ### 5.1 Descrição
@@ -551,7 +487,7 @@
 1. O usuário acessa a página da banca que deseja favoritar.
 1. O usuário clica no botão "Favoritar banca", que possui a forma de um coração.
 1. A banca é adicionada à lista de favoritos do usuário. -->
-<!-- ## 11 UC11 - Realizar Pagamento
+<!-- ## 9 UC09 - Realizar Pagamento
 [Voltar ao Índice](#indice)
 
 ### 11.1 Descrição
@@ -581,7 +517,7 @@
 1. A aplicação retorna uma mensagem para escolha de outra forma de pagamento
 1. O usuário retorna à página anterior para escolha de outra forma de pagamento.
 
-## 12 UC12 - Deslogar da aplicação Otaku Store
+## 10 UC10 - Deslogar da aplicação Otaku Store
 [Voltar ao índice](#Índice)
 
 ### 11.1 Descrição
@@ -785,3 +721,35 @@ Os campos são limpos.
 #### 11.5.3 Fluxo de Exceção FE01: CPF/CNPJ inválidos.
 1. A aplicação retorna uma mensagem informando CPF/CNPJ inaválido.
 1. Usuário retorna a página de pagamento. -->
+<!-- ## 4 UC04 - Trocar endereço
+[Voltar ao Índice](#indice)
+
+### 4.1 Descrição
+* Este caso de uso refere-se à trocar a localização atual do visitante ou usuário.
+
+### 4.2 Ator Principal
+* Visitante ou Usuário.
+
+### 4.3 Pré-condições
+* Acessar a aplicação Otaku Store.
+* Conexão estável com a internet.
+
+### 4.4 Pós-condições
+* Sistema respondendo coerentemente com a localização inserida.
+
+### 4.5 Fluxo de Eventos
+#### 4.5.1 Fluxo principal
+1. Visitante ou usuário acessa a aplicação Otaku Store
+1. Visitante ou usuário clica no ícone "TROCAR"
+1. Visitante ou usuário seleciona a opção “Usar minha localização”
+1. Localização é trocada usando GPS do aparelho
+
+#### 4.5.2 Fluxo Alternativo FA01: Inserir endereço manualmente
+1. Visitante ou usuário seleciona a opção "Inserir endereço".
+1. Visitante ou usuário coloca seu CEP para ajudar, ou vai diretamente preencher os campos: estado, cidade, endereço, número.
+1. Visitante ou usuário seleciona o endereço sugerido pela aplicação.
+1. Localização é trocada.
+
+#### 4.5.3 Fluxo Alternativo FA02: Utilizar últimos endereços utilizados
+1. Visitante ou usuário seleciona dentre os endereços listados na tabela “Últimos endereços usados”
+1. Localização é trocada. -->
