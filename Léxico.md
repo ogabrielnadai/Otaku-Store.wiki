@@ -5,14 +5,15 @@
 #  Léxicos
 
 > "Léxicos responsáveis por esclarecer qualquer dúvida a respeito de termos utilizados nesta wiki durante o projeto Otaku Store."
-#Indice
 
+# Indice
 
 ## Título
 [Voltar ao Índice](#indice)
+
 | Nome | Adicional |
 | ------------- | ------------- |
-| Noção         |  |
-| Classificação |  |
-| Impacto(s)    |  |
-| Sinônimo(s)   |  |
+| Noção         | x |
+| Classificação | x |
+| Impacto(s)    | x |
+| Sinônimo(s)   | x |
