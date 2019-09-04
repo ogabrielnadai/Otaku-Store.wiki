@@ -8,5 +8,6 @@
 
 * [Especificação de Casos de Uso](https://github.com/GabJango/Otaku-Store/wiki/Especifica%C3%A7%C3%A3o-de-Casos-de-Uso)
 * [UML](https://github.com/GabJango/Otaku-Store/wiki/UML)
+* [Léxico](https://github.com/GabJango/Otaku-Store/wiki/Léxico)
 
 ***
