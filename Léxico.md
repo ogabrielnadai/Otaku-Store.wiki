@@ -11,8 +11,22 @@
 ## Título
 [Voltar ao Índice](#indice)
 
+<div style="color: red;"> </div>
+
 | Nome | Classificação | Noção |
 | ------------- | ------------- | ------------- |
-| x | x | x |
-| x | x | x |
-
+| Banca | Substantivo | Objeto  |
+| Mangá | Substantivo | Objeto |
+| Usuário | Substantivo | Suspeito |
+| Campo | Substantivo | Objeto |
+| Palavras-chave | Substantivo | Objeto |
+| Perfil | Substantivo | Objeto |
+| Avaliação | Substantivo | Objeto |
+| Aplicação | Verbo | Objeto |
+| Pesquisa | Verbo | Objeto |
+| Busca | Verbo | Objeto |
+| busca de Banca | Outros| Objeto |
+| campo de pesquisa | Outros| Objeto |
+| pesquisa de banca | Outros| Objeto |
+| Aba de avaliações | Outros| Objeto |
+| lista de bancas | Outros| Objeto |
