@@ -11,9 +11,8 @@
 ## Título
 [Voltar ao Índice](#indice)
 
-| Nome | Adicional |
-| ------------- | ------------- |
-| Noção         | x |
-| Classificação | x |
-| Impacto(s)    | x |
-| Sinônimo(s)   | x |
+| Nome | Classificação | Noção |
+| ------------- | ------------- | ------------- |
+| x | x | x |
+| x | x | x |
+
