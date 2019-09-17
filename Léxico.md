@@ -18,15 +18,20 @@
 | Banca | Substantivo | Objeto  |
 | Mangá | Substantivo | Objeto |
 | Usuário | Substantivo | Suspeito |
-| Campo | Substantivo | Objeto |
-| Palavras-chave | Substantivo | Objeto |
-| Perfil | Substantivo | Objeto |
-| Avaliação | Substantivo | Objeto |
-| Aplicação | Verbo | Objeto |
-| Pesquisa | Verbo | Objeto |
-| Busca | Verbo | Objeto |
-| busca de Banca | Outros| Objeto |
-| campo de pesquisa | Outros| Objeto |
-| pesquisa de banca | Outros| Objeto |
-| Aba de avaliações | Outros| Objeto |
-| lista de bancas | Outros| Objeto |
+| aplicação Otaku Store | Substantivo | outros |
+| campo de pesquisa | Substantivo | outros |
+| palavra-chave | Substantivo | outros |
+| recebe mensagem | Substantivo | outros |
+| avaliações | Substantivo | outros |
+| visualizar todas as avaliações | Substantivo | outros |
+| Perfil da banca | Substantivo | outros |
+| mostradas | Substantivo | objeto |
+| abre a aplicação | Substantivo | outros |
+| seleciona a banca | Substantivo | outros |
+| aba de avaliações | Substantivo | outros |
+| Carrinho | Substantivo | objeto |
+| pesquisa | verbo| objeto |
+| valor total | Substantivo | objeto |
+| taxa de entrega | Substantivo | objeto |
+| Adicionar mais itens | Substantivo | objeto |
+| realizar pagamento  | Substantivo | objeto |
