@@ -35,3 +35,18 @@
 | taxa de entrega | Substantivo | objeto |
 | Adicionar mais itens | Substantivo | objeto |
 | realizar pagamento  | Substantivo | objeto |
+| forma de pagamento  | Substantivo | objeto |
+| pagamento  | Verbo | objeto |
+| pedido  | Verbo | objeto |
+| status do pedido  | Substantivo | objeto |
+| comentário  | Verbo | objeto |
+| horário de funcionamento  | Substantivo | objeto |
+| comentário  | Verbo | objeto |
+| aba de informações  | Substantivo | objeto |
+| lista de Bancas  | Substantivo | objeto |
+| contato  | Substantivo | objeto |
+| e-mail  | Substantivo | objeto |
+| Número de telefone  | Substantivo | objeto |
+| Fale conosco  | Substantivo | objeto |
+| Cliente  | Substantivo | objeto |
+| dúvidas  | Substantivo | objeto |
