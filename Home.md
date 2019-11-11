@@ -8,5 +8,5 @@ Equipe:
 | Kaique Christian   | 20170316 | kaiquechristian09@gmail.com  |
 | Bruno Mirandola    | 20172280 | b_beraldi@hotmail.com        |
 | Bruno Fiori        | 20171698 | brunocfiori@hotmail.com      |
-
+| Lucas Cebin        | 20170241 | lucascebin@gmail.com         |
 ` Análise e Projeto de Sistemas 2019/2 - Grupo OtakuStore `
